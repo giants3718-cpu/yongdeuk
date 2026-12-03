@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>질병관리청 주요 업무 안내 포털 | 건강한 국민, 안전한 사회</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">본문 바로가기</a>
+
+  <!-- 상단 정부 안내 바 -->
+  <div class="gov-banner">
+    <div class="container gov-banner-inner">
+      <div class="gov-badge">
+        <span class="gov-flag" aria-hidden="true">🇰🇷</span>
+        <span>대한민국 국민을 위한 질병관리청 주요 업무 안내 포털입니다.</span>
+      </div>
+      <div class="accessibility-controls" aria-label="화면 설정">
+        <button type="button" id="font-decrease" class="acc-btn" title="글자 작게">가-</button>
+        <button type="button" id="font-reset" class="acc-btn" title="기본 글자 크기">기본</button>
+        <button type="button" id="font-increase" class="acc-btn" title="글자 크게">가+</button>
+        <button type="button" id="contrast-toggle" class="acc-btn acc-contrast" aria-pressed="false">고대비</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 헤더 및 내비게이션 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="질병관리청 포털 홈">
+        <div class="brand-mark" aria-hidden="true">KDCA</div>
+        <div class="brand-text">
+          <span class="brand-title">질병관리청</span>
+          <span class="brand-sub">Korea Disease Control and Prevention Agency</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <ul>
+          <li><a href="#core-tasks">6대 주요 업무</a></li>
+          <li><a href="#citizen-services">국민 맞춤 서비스</a></li>
+          <li><a href="#health-alerts">감염병·건강 소식</a></li>
+          <li><a href="#agency-overview">기관 및 콜센터</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- 모바일 드로어 메뉴 -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <ul>
+        <li><a href="#core-tasks">6대 주요 업무</a></li>
+        <li><a href="#citizen-services">국민 맞춤 서비스</a></li>
+        <li><a href="#health-alerts">감염병·건강 소식</a></li>
+        <li><a href="#agency-overview">기관 및 콜센터</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 히어로 섹션 -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-eyebrow">국민의 건강한 일상을 지키는 과학적 방역·보건</span>
+          <h1>건강한 국민, 안전한 사회를 위한<br /><strong>질병관리청 주요 업무</strong>를 소개합니다</h1>
+          <p class="hero-desc">
+            질병관리청은 감염병 예방과 위기 대응부터 국가예방접종, 공항·항만 검역, 만성질환 관리,
+            보건의료 연구개발(R&D)까지 국민의 생명과 건강을 보호하는 핵심 업무를 수행합니다.
+          </p>
+          <div class="hero-search">
+            <label for="portal-search" class="sr-only">업무 또는 서비스 검색</label>
+            <input type="search" id="portal-search" placeholder="예: 예방접종, 검역, 역학조사, 건강영양조사..." />
+            <button type="button" id="search-btn">검색</button>
+          </div>
+          <div class="hero-tags" aria-label="자주 찾는 키워드">
+            <span>자주 찾는 키워드:</span>
+            <button type="button" class="tag-btn" data-keyword="예방접종">국가예방접종</button>
+            <button type="button" class="tag-btn" data-keyword="검역">해외유입 검역</button>
+            <button type="button" class="tag-btn" data-keyword="감염병">감염병 감시</button>
+            <button type="button" class="tag-btn" data-keyword="만성질환">만성질환 조사</button>
+          </div>
+        </div>
+
+        <aside class="hero-photo-card" aria-label="메인 테마 이미지">
+          <img
+            src="hero-photo.jpg"
+            alt="메인 테마 인물 사진"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="photo-placeholder" style="display: none;">
+            <strong>사진 파일이 필요합니다</strong>
+            <span>폴더에 <code>hero-photo.jpg</code> 파일을 넣어주세요.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 6대 주요 업무 섹션 -->
+    <section id="core-tasks" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">CORE RESPONSIBILITIES</span>
+            <h2>질병관리청 6대 주요 업무</h2>
+            <p>카드를 선택하면 세부 추진 과제와 국민 이용 안내를 자세히 확인할 수 있습니다.</p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="업무 분야 필터">
+            <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">전체</button>
+            <button type="button" class="filter-tab" data-filter="infectious" role="tab" aria-selected="false">감염병·검역</button>
+            <button type="button" class="filter-tab" data-filter="prevention" role="tab" aria-selected="false">예방접종·만성질환</button>
+            <button type="button" class="filter-tab" data-filter="research" role="tab" aria-selected="false">연구개발·기후보건</button>
+          </div>
+        </div>
+
+        <div id="tasks-grid" class="tasks-grid">
+          <!-- JS로 렌더링 -->
+        </div>
+        <p id="no-results" class="no-results" hidden>검색 조건에 일치하는 업무가 없습니다. 다른 키워드로 검색해 보세요.</p>
+      </div>
+    </section>
+
+    <!-- 국민 맞춤 서비스 -->
+    <section id="citizen-services" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">CITIZEN SERVICES</span>
+            <h2>국민이 바로 이용하는 핵심 서비스</h2>
+            <p>일상생활과 해외여행, 건강관리에 필요한 질병관리청 주요 대국민 서비스를 안내합니다.</p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">💉</div>
+            <h3>예방접종 도우미</h3>
+            <p>어린이·성인 예방접종 일정 확인, 위탁의료기관 찾기, 예방접종 증명서 발급을 지원합니다.</p>
+            <span class="service-meta">대상: 영유아, 청소년, 어르신, 임신부</span>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">✈️</div>
+            <h3>해외감염병 NOW</h3>
+            <p>방문 국가별 감염병 발생 정보, 주의해야 할 질병, 입국 시 검역 안내를 제공합니다.</p>
+            <span class="service-meta">대상: 해외 출국 및 입국 예정자</span>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">📊</div>
+            <h3>감염병 포털</h3>
+            <p>법정감염병 전수·표본감시 통계, 주간·월간 발생 추이, 질환별 예방수칙을 확인할 수 있습니다.</p>
+            <span class="service-meta">대상: 일반 국민, 의료기관, 지자체</span>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🩺</div>
+            <h3>국가건강조사 통계</h3>
+            <p>국민건강영양조사 및 지역사회건강조사 결과를 바탕으로 우리 지역과 국민의 건강 수준을 공개합니다.</p>
+            <span class="service-meta">대상: 연구자, 지자체, 일반 국민</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 감염병·건강 소식 -->
+    <section id="health-alerts" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">NEWS &amp; ALERTS</span>
+            <h2>주요 건강 소식 및 계절별 안내</h2>
+            <p>국민이 꼭 알아야 할 시기별 감염병 예방수칙과 주요 보건 정보를 모았습니다.</p>
+          </div>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card">
+            <span class="news-badge badge-alert">호흡기 감염병</span>
+            <h3>인플루엔자·호흡기 감염병 예방수칙 안내</h3>
+            <p>올바른 손 씻기, 기침 예절 준수, 실내 환기 및 고위험군 예방접종 참여를 권장합니다.</p>
+            <span class="news-date">상시 안내</span>
+          </article>
+          <article class="news-card">
+            <span class="news-badge badge-info">해외여행</span>
+            <h3>해외여행 전후 검역 및 감염병 주의사항</h3>
+            <p>출국 전 방문국 감염병 정보 확인, 입국 시 유증상자 검역관 신고 및 1339 상담 안내.</p>
+            <span class="news-date">검역 안내</span>
+          </article>
+          <article class="news-card">
+            <span class="news-badge badge-health">기후·건강</span>
+            <h3>기후변화 대비 한파·폭염 건강피해 예방</h3>
+            <p>기온 급변에 따른 한랭질환·온열질환 감시체계 운영 및 취약계층 건강관리 수칙을 제공합니다.</p>
+            <span class="news-date">기후보건</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 기관 및 콜센터 안내 -->
+    <section id="agency-overview" class="section section-cta">
+      <div class="container cta-box">
+        <div>
+          <span class="section-kicker">CONTACT &amp; SUPPORT</span>
+          <h2>질병관리청 콜센터 1339</h2>
+          <p>
+            감염병 의심 증상 상담, 예방접종 문의, 해외여행 전후 건강 상담이 필요할 때는
+            국번 없이 <strong>1339</strong>로 연락하세요. (연중무휴 24시간 운영)
+          </p>
+        </div>
+        <div class="cta-actions">
+          <a href="tel:1339" class="btn-primary">1339 전화 연결</a>
+          <a href="#core-tasks" class="btn-secondary">주요 업무 다시 보기</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <strong>질병관리청 (KDCA)</strong>
+        <p>(28159) 충청북도 청주시 흥덕구 오송읍 오송생명2로 187 질병관리청</p>
+        <p>대표전화: 1339 (질병관리청 콜센터, 유료/무료 안내 정책 준수)</p>
+      </div>
+      <div class="footer-meta">
+        <p>본 페이지는 질병관리청의 주요 업무를 국민에게 알기 쉽게 소개하기 위해 제작된 정보전달 포털입니다.</p>
+        <p class="copyright">© 2026 Korea Disease Control and Prevention Agency Portal.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 업무 상세 모달 -->
+  <div id="task-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span id="modal-category" class="modal-category"></span>
+          <h2 id="modal-title"></h2>
+        </div>
+        <button type="button" id="modal-close" class="modal-close" aria-label="창 닫기">✕</button>
+      </div>
+      <div class="modal-body">
+        <p id="modal-summary" class="modal-summary"></p>
+        <div class="modal-section">
+          <h3>주요 추진 업무</h3>
+          <ul id="modal-tasks"></ul>
+        </div>
+        <div class="modal-section">
+          <h3>국민 이용 및 참여 안내</h3>
+          <p id="modal-guide"></p>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <span id="modal-contact" class="modal-contact"></span>
+        <button type="button" id="modal-confirm" class="btn-primary">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
